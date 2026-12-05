@@ -1,0 +1,8 @@
+{
+  "retro": {"cover": "cover-newspaper", "bg": "#efe3c8", "paper": "#fbf5e6", "ink": "#2f241c", "accent": "#a63d2a", "accent2": "#d89b3c", "dark": "#33473f", "head": "Abril", "script": "Caveat", "body": "Elite", "texture": "grain", "deco": "★"},
+  "vintage-newspaper": {"cover": "cover-newspaper", "bg": "#e9e4d6", "paper": "#f5f1e6", "ink": "#1c1b19", "accent": "#6b1f1f", "accent2": "#8a8372", "dark": "#262522", "head": "Playfair", "script": "Caveat", "body": "Elite", "texture": "grain", "deco": "✦"},
+  "maroon-scrapbook": {"cover": "cover-polaroid", "bg": "#5c1620", "paper": "#f4eadb", "ink": "#3a1418", "accent": "#8e2433", "accent2": "#d9a5a0", "dark": "#3d0d15", "head": "Playfair", "script": "Caveat", "body": "Lora", "texture": "grain", "deco": "♥"},
+  "cherry-blossom": {"cover": "cover-polaroid", "bg": "#f8dde3", "paper": "#fff8f6", "ink": "#4a2c36", "accent": "#c4567a", "accent2": "#f0a9bd", "dark": "#7d3b55", "head": "Playfair", "script": "Caveat", "body": "Lora", "texture": "petals", "deco": "✿"},
+  "minimal": {"cover": "cover-polaroid", "bg": "#f6f5f2", "paper": "#ffffff", "ink": "#171717", "accent": "#171717", "accent2": "#c9c5bc", "dark": "#222222", "head": "Playfair", "script": "Lora", "body": "Poppins", "texture": "none", "deco": "—"},
+  "polaroid-pop": {"cover": "cover-polaroid", "bg": "#fbe7a8", "paper": "#fffdf6", "ink": "#23303f", "accent": "#d8503a", "accent2": "#4f9a94", "dark": "#23303f", "head": "Poppins", "script": "Caveat", "body": "Poppins", "texture": "grid", "deco": "☻"}
+}
